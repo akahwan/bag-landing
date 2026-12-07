@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>담 가죽가방</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="logo" href="#top">담<small>가죽가방 공방</small></a>
+    <nav aria-label="주요 메뉴">
+      <a href="#shop">컬렉션</a><a href="#craft">만드는 과정</a><a href="#material">소재·사이즈</a><a href="#faq">자주 묻는 질문</a><a href="#contact">문의</a>
+    </nav>
+    <button class="cartbtn" id="openCart" type="button">장바구니 <span id="cnt">0</span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <h1>매일 드는 가방,<br>오래 쓰는 가죽으로</h1>
+      <div>
+        <p>이탈리아산 베지터블 가죽을 손바느질로 엮어 만드는 소량 생산 가방입니다. 쓸수록 색이 깊어지고, 수선은 평생 무료예요.</p>
+        <div class="acts">
+          <a class="btn fill" href="#shop">컬렉션 보기</a>
+          <a class="btn ghost" href="#craft">만드는 과정</a>
+        </div>
+      </div>
+    </div>
+    <div class="shelf" aria-hidden="true"><svg id="shelf" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax meet"></svg></div>
+  </div>
+</section>
+<div class="facts" style="color:var(--bone)">
+  <div><b>100% 손바느질</b><span>새들 스티치 방식</span></div>
+  <div><b>평생 무료 수선</b><span>구매 이력만 있으면 OK</span></div>
+  <div><b>5만원 이상 무료배송</b><span>평일 오후 2시 전 주문 당일 출고</span></div>
+  <div><b>14일 교환·반품</b><span>사용 흔적이 없는 경우</span></div>
+</div>
+
+<section class="band" id="shop">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>컬렉션</h2><p class="lead">출근용 토트부터 주말 크로스백까지, 여섯 가지 기본형을 세 가지 색으로 만듭니다.</p></div>
+      <div class="chips" id="chips" role="group" aria-label="종류 필터"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="note">상품명·가격·재고는 예시용 샘플입니다.</p>
+  </div>
+</section>
+
+<section class="band craft" id="craft">
+  <div class="wrap">
+    <h2>가방 하나에 약 12시간</h2>
+    <p class="lead">재단부터 마감까지 한 사람이 끝까지 만듭니다. 그래서 하루에 만들 수 있는 수량이 정해져 있어요.</p>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band" id="material">
+  <div class="wrap two">
+    <div>
+      <h2>소재와 사이즈</h2>
+      <p class="lead">식물성 타닌으로 무두질한 소가죽을 씁니다. 처음엔 단단하고 밝지만, 손때와 햇빛을 받으며 부드럽고 짙어져요.</p>
+      <div class="swatches">
+        <span class="sw"><i style="background:#a6542a"></i>코냑</span>
+        <span class="sw"><i style="background:#2b211c"></i>다크초코</span>
+        <span class="sw"><i style="background:#d9c3a3"></i>내추럴</span>
+      </div>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>모델</th><th>가로×세로×폭</th><th>무게</th><th>수납</th></tr></thead>
+        <tbody id="sizes"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band faq" id="faq" style="padding-top:0">
+  <div class="wrap two">
+    <h2>자주 묻는 질문</h2>
+    <div>
+      <details open><summary>비 오는 날 들어도 되나요?</summary><p>가벼운 비는 괜찮습니다. 젖었다면 마른 천으로 두드려 닦고 그늘에서 말려 주세요. 드라이어 바람은 가죽을 갈라지게 합니다.</p></details>
+      <details><summary>각인 서비스가 있나요?</summary><p>주문 시 요청란에 영문 이니셜 최대 5자까지 적어 주시면 무료로 각인해 드립니다. 각인 상품은 교환·반품이 어려워요.</p></details>
+      <details><summary>수선은 어떻게 맡기나요?</summary><p>아래 문의 양식으로 사진과 함께 연락 주시면 택배 접수 방법을 안내해 드립니다. 바느질 터짐·엣지 재마감은 평생 무료입니다.</p></details>
+      <details><summary>제작 기간은 얼마나 걸리나요?</summary><p>재고 상품은 당일 출고, 재고가 없는 색상은 제작 후 7~10일 안에 보내 드립니다.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap two">
+    <div>
+      <h2>새 제품 소식 받기</h2>
+      <p>한 달에 한 번, 새로 만든 가방과 공방 소식만 보내 드립니다. 수선·단체 주문 문의도 여기로 남겨 주세요.</p>
+    </div>
+    <form id="sub" novalidate>
+      <label for="em">이메일</label>
+      <input id="em" type="email" placeholder="name@example.com" autocomplete="email" required>
+      <button class="btn" type="submit">구독하기</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap cols">
+    <div><b>담 가죽가방 공방</b><p>손으로 꿰매 오래 쓰는 가방을 만듭니다.</p></div>
+    <div><b>공방</b><p>서울시 성동구 성수이로 00길 12, 1층<br>화–토 11:00–19:00 (일·월 휴무)</p></div>
+    <div><b>연락처</b><p>전화 02-555-0123<br>hello@dam-leather.example</p></div>
+    <div><b>안내</b><p>주소·연락처·사업자 정보는 샘플입니다.<br>© 2026 담</p></div>
+  </div>
+</footer>
+
+<div class="dim" id="dim"></div>
+<aside class="drawer" id="drawer" aria-label="장바구니" aria-hidden="true">
+  <div class="dh"><h3>장바구니</h3><button class="x" id="closeCart" type="button" aria-label="닫기">×</button></div>
+  <div class="items" id="items"></div>
+  <div class="df">
+    <div class="sum"><span>합계</span><span id="total">0원</span></div>
+    <span id="ship" style="font-size:14px;color:var(--soft)"></span>
+    <button class="btn fill" id="order" type="button">주문하기</button>
+    <p class="msg" id="omsg" role="status" style="font-size:14px"></p>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
